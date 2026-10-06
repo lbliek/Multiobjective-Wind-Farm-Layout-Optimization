@@ -197,12 +197,17 @@ class WindFarmEvaluator:
         AEP = -1*self.objective1(x) # -1 * annual energy production in GWh, averaged over 5 years
         CL = self.objective3(x,hub) # cable length in meters
 
+        #max AEP: 74.55 GWh, this gives a capacity factor of 0.34
+        #AEP = 74.55
+        #AEP = 74.55*0.5/0.34 #set to max AEP and also enforce capacity factor to be 0.5
+
         # Use LCOE formula and numbers from [1]: https://guidetoanoffshorewindfarm.com/wind-farm-costs/
         # Using some simplifications. Also note that numbers are for a 67-turbine UK wind farm.
+        # For cable costs, data from TNO is used instead.
 
         expected_lifetime = 30 # nr. of years the system is expected to produce energy
         discount_rate = 0.065 # annual effective discount rate
-        begins = 3 # interval in which energy production begins
+        begins = 1 # interval in which energy production begins
         if begins >= expected_lifetime:
             print('This might cause division by 0')
         discE = 0 # discounted sum of electrical energy
@@ -217,20 +222,16 @@ class WindFarmEvaluator:
                 construction_turbine = 1.2*MW*self.n_turbines
                 balance_of_plant = 1.024*MW*self.n_turbines #disregarding cables but including export cable
                 installation = 0.807*MW*self.n_turbines #disregarding offshore cable installation
-                cable_costs = 0.269*MW*self.n_turbines #disregarding export cable which presumably goes from substation to land
+                #cable_costs = 0.269*MW*self.n_turbines #disregarding export cable which presumably goes from substation to land
+                cable_costs = CL*1.2/1000 + 1*self.n_turbines # Use data from TNO instead (in euros)
 
                 decommission_costs = 0.853*MW*self.n_turbines #Disregarded.
 
-                # correct cable costs according to cable length, assume they are between 50% and 150% of given costs
-                max_CL = self.farm_length * (self.n_turbines + 1)  # most cable lengths should be below this number
-                min_CL = self.rotor_diameter * 2 * self.n_turbines  # most cable lengths should be above this number
-                cable_costs_corrected = 0.5* cable_costs + cable_costs*(CL-min_CL)/(max_CL-min_CL)
-                #cables are around 4% of total costs including OPEX
-
                 # Calculate CAPEX, disregard decommission costs
                 CAPEX = (project_development+construction_turbine+balance_of_plant+
-                         installation+cable_costs_corrected)
+                         installation)
                 CAPEX *= pound_to_euro # convert to euros
+                CAPEX += cable_costs # cable costs were already in euros
 
             OPEX = 0.085*MW*self.n_turbines #in pounds, from [1]
             OPEX *= pound_to_euro  # convert to euros
@@ -244,7 +245,7 @@ class WindFarmEvaluator:
         discC *= 1000000 # Convert from million euros to euros
         LCOE = discC / discE # Levellized cost of electricity in euro/MWh. Should be around 50-150 euro, though below 50 possible
         # In reality LCOE can drop to 50 or even below with modern turbines, but with these 5MW
-        # wind turbines, around 162 is the lowest we can get
+        # wind turbines, around 139 is the lowest we can get
         # Cable distance can influence the LCOE by a few euros/MWh (definitely no more than 10 euros)
 
         return LCOE
