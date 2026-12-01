@@ -5,7 +5,7 @@ from optimisation.qLogNParEGO import run_qlognparego  # use your actual filename
 
 
 algorithm_seed = 2026
-problem_nr = 19
+problem_nr = 0
 
 
 with open("results/generated/classC/problems.pkl", "rb") as f:

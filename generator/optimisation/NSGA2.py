@@ -131,21 +131,60 @@ class MyCallback(Callback):
         self.X = []
         self.F = []
         self.G = []
-        self._added_initial_pop = False
 
     def notify(self, algorithm):
-        if not self._added_initial_pop:
-            pop = algorithm.pop
-            self.X.append(pop.get("X"))
-            self.F.append(pop.get("F"))
-            self.G.append(pop.get("G"))
-            self._added_initial_pop = True
+        # first time ：initial population
+        # after：population of every generation
+        batch = algorithm.off
 
-        off = getattr(algorithm, "off", None)
-        if off is not None and len(off) > 0:
-            self.X.append(off.get("X"))
-            self.F.append(off.get("F"))
-            self.G.append(off.get("G"))
+        if batch is not None and len(batch) > 0:
+            self.X.append(batch.get("X").copy())
+            self.F.append(batch.get("F").copy())
+            self.G.append(batch.get("G").copy())
+
+# class MyCallback(Callback):
+#     def __init__(self):
+#         super().__init__()
+#         self.X = []
+#         self.F = []
+#         self.G = []
+#         self._added_initial_pop = False
+
+#     def notify(self, algorithm):
+#         if not self._added_initial_pop:
+            
+#             batch = algorithm.pop
+#             self._added_initial_pop = True
+#         else:
+            
+#             batch = algorithm.off
+
+#         if batch is not None and len(batch) > 0:
+#             self.X.append(batch.get("X").copy())
+#             self.F.append(batch.get("F").copy())
+#             self.G.append(batch.get("G").copy())
+            
+# class MyCallback(Callback):
+#     def __init__(self):
+#         super().__init__()
+#         self.X = []
+#         self.F = []
+#         self.G = []
+#         self._added_initial_pop = False
+
+#     def notify(self, algorithm):
+#         if not self._added_initial_pop:
+#             pop = algorithm.pop
+#             self.X.append(pop.get("X"))
+#             self.F.append(pop.get("F"))
+#             self.G.append(pop.get("G"))
+#             self._added_initial_pop = True
+
+#         off = getattr(algorithm, "off", None)
+#         if off is not None and len(off) > 0:
+#             self.X.append(off.get("X"))
+#             self.F.append(off.get("F"))
+#             self.G.append(off.get("G"))
 
 
 # def make_initial_population(evaluator, pop_size: int, seed: int = 2026):
@@ -169,7 +208,7 @@ class MyCallback(Callback):
 
 def make_initial_population(evaluator, pop_size: int, seed: int = 2026):
     """
-    Generate an initial feasible population using NSGA2's own sampling logic.
+    Generate an initial population by uniformly sampling turbine coordinates.
     """
     rng = np.random.default_rng(seed)
     X_init = []

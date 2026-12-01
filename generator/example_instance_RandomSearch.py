@@ -5,7 +5,7 @@ from optimisation.randomsearch import run_random_search
 
 
 algorithm_seed = 2026
-problem_nr = 19  # 0 = classC Problem 1
+problem_nr = 0# 0 = classC Problem 1
 
 
 with open("results/generated/classC/problems.pkl", "rb") as f:

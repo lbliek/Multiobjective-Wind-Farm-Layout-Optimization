@@ -1,7 +1,8 @@
 import pandas as pd
 from pathlib import Path
 
-results_dir = Path("results")
+# results_dir = Path("results")
+results_dir = Path(__file__).resolve().parent.parent / "results"
 
 files = [
     # "random_search_1_2026.csv",
@@ -10,9 +11,9 @@ files = [
     # "qlognparego_1_2026.csv",
 
     
-    "random_classC_problem_1_seed_2026.csv",
-    "nsga2_classC_problem_1_seed_2026.csv",
-    "qlognehvi_classC_problem_1_seed_2026.csv",
+    "random_classC_problem_41_seed_2026.csv",
+    "nsga2_classC_problem_41_seed_2026.csv",
+
 ]
 
 all_feas = []
@@ -21,7 +22,8 @@ for f in files:
     path = results_dir / f
     df = pd.read_csv(path)
 
-    feas = df[df["feasible"] == 1][["f1", "f2", "f3"]]
+    feas = df[df["feasible"] == 1][["f13", "f2"]]
+    # feas = df[df["feasible"] == 1][["f1", "f2", "f3"]]
     all_feas.append(feas)
 
 all_feas = pd.concat(all_feas, ignore_index=True)

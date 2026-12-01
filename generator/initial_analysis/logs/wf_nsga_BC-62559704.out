@@ -1,0 +1,506 @@
+
+START run_all_B_instances_NSGA2.py
+Loading problem number  1
+NSGA2 computation time: 2.190110547002405 seconds
+Saved: results/nsga2_classB_problem_1_seed_2026.csv
+feasible_rate = 0.4820 (241/500)
+Solved problem number  1
+Loading problem number  2
+NSGA2 computation time: 2.038589641917497 seconds
+Saved: results/nsga2_classB_problem_2_seed_2026.csv
+feasible_rate = 0.5240 (262/500)
+Solved problem number  2
+Loading problem number  3
+NSGA2 computation time: 2.0401955698616803 seconds
+Saved: results/nsga2_classB_problem_3_seed_2026.csv
+feasible_rate = 0.5600 (280/500)
+Solved problem number  3
+Loading problem number  4
+NSGA2 computation time: 2.04578659706749 seconds
+Saved: results/nsga2_classB_problem_4_seed_2026.csv
+feasible_rate = 0.5580 (279/500)
+Solved problem number  4
+Loading problem number  5
+NSGA2 computation time: 2.0419615379069 seconds
+Saved: results/nsga2_classB_problem_5_seed_2026.csv
+feasible_rate = 0.5640 (282/500)
+Solved problem number  5
+Loading problem number  6
+NSGA2 computation time: 2.042975943069905 seconds
+Saved: results/nsga2_classB_problem_6_seed_2026.csv
+feasible_rate = 0.4900 (245/500)
+Solved problem number  6
+Loading problem number  7
+NSGA2 computation time: 2.108030619099736 seconds
+Saved: results/nsga2_classB_problem_7_seed_2026.csv
+feasible_rate = 0.5660 (283/500)
+Solved problem number  7
+Loading problem number  8
+NSGA2 computation time: 2.2764523900114 seconds
+Saved: results/nsga2_classB_problem_8_seed_2026.csv
+feasible_rate = 0.5640 (282/500)
+Solved problem number  8
+Loading problem number  9
+NSGA2 computation time: 2.3027314101345837 seconds
+Saved: results/nsga2_classB_problem_9_seed_2026.csv
+feasible_rate = 0.5200 (260/500)
+Solved problem number  9
+Loading problem number  10
+NSGA2 computation time: 2.3444960908964276 seconds
+Saved: results/nsga2_classB_problem_10_seed_2026.csv
+feasible_rate = 0.5440 (272/500)
+Solved problem number  10
+Loading problem number  11
+NSGA2 computation time: 2.2175400438718498 seconds
+Saved: results/nsga2_classB_problem_11_seed_2026.csv
+feasible_rate = 0.5700 (285/500)
+Solved problem number  11
+Loading problem number  12
+NSGA2 computation time: 2.146640235092491 seconds
+Saved: results/nsga2_classB_problem_12_seed_2026.csv
+feasible_rate = 0.4920 (246/500)
+Solved problem number  12
+Loading problem number  13
+NSGA2 computation time: 2.166591471992433 seconds
+Saved: results/nsga2_classB_problem_13_seed_2026.csv
+feasible_rate = 0.5840 (292/500)
+Solved problem number  13
+Loading problem number  14
+NSGA2 computation time: 2.1366791140753776 seconds
+Saved: results/nsga2_classB_problem_14_seed_2026.csv
+feasible_rate = 0.5240 (262/500)
+Solved problem number  14
+Loading problem number  15
+NSGA2 computation time: 2.169371447060257 seconds
+Saved: results/nsga2_classB_problem_15_seed_2026.csv
+feasible_rate = 0.5240 (262/500)
+Solved problem number  15
+Loading problem number  16
+NSGA2 computation time: 2.1439150229562074 seconds
+Saved: results/nsga2_classB_problem_16_seed_2026.csv
+feasible_rate = 0.4620 (231/500)
+Solved problem number  16
+Loading problem number  17
+NSGA2 computation time: 2.142569061135873 seconds
+Saved: results/nsga2_classB_problem_17_seed_2026.csv
+feasible_rate = 0.5480 (274/500)
+Solved problem number  17
+Loading problem number  18
+NSGA2 computation time: 2.1518503988627344 seconds
+Saved: results/nsga2_classB_problem_18_seed_2026.csv
+feasible_rate = 0.5360 (268/500)
+Solved problem number  18
+Loading problem number  19
+NSGA2 computation time: 2.2107135700061917 seconds
+Saved: results/nsga2_classB_problem_19_seed_2026.csv
+feasible_rate = 0.5800 (290/500)
+Solved problem number  19
+Loading problem number  20
+NSGA2 computation time: 2.1928451901767403 seconds
+Saved: results/nsga2_classB_problem_20_seed_2026.csv
+feasible_rate = 0.5520 (276/500)
+Solved problem number  20
+Loading problem number  21
+NSGA2 computation time: 2.164824938168749 seconds
+Saved: results/nsga2_classB_problem_21_seed_2026.csv
+feasible_rate = 0.4400 (220/500)
+Solved problem number  21
+Loading problem number  22
+NSGA2 computation time: 2.055750663159415 seconds
+Saved: results/nsga2_classB_problem_22_seed_2026.csv
+feasible_rate = 0.6040 (302/500)
+Solved problem number  22
+Loading problem number  23
+NSGA2 computation time: 2.0379852880723774 seconds
+Saved: results/nsga2_classB_problem_23_seed_2026.csv
+feasible_rate = 0.5480 (274/500)
+Solved problem number  23
+Loading problem number  24
+NSGA2 computation time: 2.041053346823901 seconds
+Saved: results/nsga2_classB_problem_24_seed_2026.csv
+feasible_rate = 0.5460 (273/500)
+Solved problem number  24
+Loading problem number  25
+NSGA2 computation time: 2.047419446054846 seconds
+Saved: results/nsga2_classB_problem_25_seed_2026.csv
+feasible_rate = 0.5100 (255/500)
+Solved problem number  25
+Loading problem number  26
+NSGA2 computation time: 2.049184198025614 seconds
+Saved: results/nsga2_classB_problem_26_seed_2026.csv
+feasible_rate = 0.4920 (246/500)
+Solved problem number  26
+Loading problem number  27
+NSGA2 computation time: 2.049154580105096 seconds
+Saved: results/nsga2_classB_problem_27_seed_2026.csv
+feasible_rate = 0.5760 (288/500)
+Solved problem number  27
+Loading problem number  28
+NSGA2 computation time: 2.09760459093377 seconds
+Saved: results/nsga2_classB_problem_28_seed_2026.csv
+feasible_rate = 0.4900 (245/500)
+Solved problem number  28
+Loading problem number  29
+NSGA2 computation time: 2.032423180062324 seconds
+Saved: results/nsga2_classB_problem_29_seed_2026.csv
+feasible_rate = 0.5720 (286/500)
+Solved problem number  29
+Loading problem number  30
+NSGA2 computation time: 2.1225049688946456 seconds
+Saved: results/nsga2_classB_problem_30_seed_2026.csv
+feasible_rate = 0.5260 (263/500)
+Solved problem number  30
+Loading problem number  31
+NSGA2 computation time: 2.305476119974628 seconds
+Saved: results/nsga2_classB_problem_31_seed_2026.csv
+feasible_rate = 0.5460 (273/500)
+Solved problem number  31
+Loading problem number  32
+NSGA2 computation time: 2.319764578016475 seconds
+Saved: results/nsga2_classB_problem_32_seed_2026.csv
+feasible_rate = 0.5320 (266/500)
+Solved problem number  32
+Loading problem number  33
+NSGA2 computation time: 2.303224890958518 seconds
+Saved: results/nsga2_classB_problem_33_seed_2026.csv
+feasible_rate = 0.4980 (249/500)
+Solved problem number  33
+Loading problem number  34
+NSGA2 computation time: 2.2429318889044225 seconds
+Saved: results/nsga2_classB_problem_34_seed_2026.csv
+feasible_rate = 0.5920 (296/500)
+Solved problem number  34
+Loading problem number  35
+NSGA2 computation time: 2.168949413811788 seconds
+Saved: results/nsga2_classB_problem_35_seed_2026.csv
+feasible_rate = 0.5260 (263/500)
+Solved problem number  35
+Loading problem number  36
+NSGA2 computation time: 2.189231309108436 seconds
+Saved: results/nsga2_classB_problem_36_seed_2026.csv
+feasible_rate = 0.5680 (284/500)
+Solved problem number  36
+Loading problem number  37
+NSGA2 computation time: 2.212153396103531 seconds
+Saved: results/nsga2_classB_problem_37_seed_2026.csv
+feasible_rate = 0.5940 (297/500)
+Solved problem number  37
+Loading problem number  38
+NSGA2 computation time: 2.1527548779267818 seconds
+Saved: results/nsga2_classB_problem_38_seed_2026.csv
+feasible_rate = 0.5680 (284/500)
+Solved problem number  38
+Loading problem number  39
+NSGA2 computation time: 2.1614433398935944 seconds
+Saved: results/nsga2_classB_problem_39_seed_2026.csv
+feasible_rate = 0.5480 (274/500)
+Solved problem number  39
+Loading problem number  40
+NSGA2 computation time: 2.151696880115196 seconds
+Saved: results/nsga2_classB_problem_40_seed_2026.csv
+feasible_rate = 0.5860 (293/500)
+Solved problem number  40
+Loading problem number  41
+NSGA2 computation time: 2.157393545145169 seconds
+Saved: results/nsga2_classB_problem_41_seed_2026.csv
+feasible_rate = 0.5800 (290/500)
+Solved problem number  41
+Loading problem number  42
+NSGA2 computation time: 2.1623040889389813 seconds
+Saved: results/nsga2_classB_problem_42_seed_2026.csv
+feasible_rate = 0.5620 (281/500)
+Solved problem number  42
+Loading problem number  43
+NSGA2 computation time: 2.16366725997068 seconds
+Saved: results/nsga2_classB_problem_43_seed_2026.csv
+feasible_rate = 0.5280 (264/500)
+Solved problem number  43
+Loading problem number  44
+NSGA2 computation time: 2.209792642155662 seconds
+Saved: results/nsga2_classB_problem_44_seed_2026.csv
+feasible_rate = 0.6140 (307/500)
+Solved problem number  44
+Loading problem number  45
+NSGA2 computation time: 2.0848277038894594 seconds
+Saved: results/nsga2_classB_problem_45_seed_2026.csv
+feasible_rate = 0.5140 (257/500)
+Solved problem number  45
+Loading problem number  46
+NSGA2 computation time: 2.084173671901226 seconds
+Saved: results/nsga2_classB_problem_46_seed_2026.csv
+feasible_rate = 0.5740 (287/500)
+Solved problem number  46
+Loading problem number  47
+NSGA2 computation time: 2.0361450500786304 seconds
+Saved: results/nsga2_classB_problem_47_seed_2026.csv
+feasible_rate = 0.5580 (279/500)
+Solved problem number  47
+Loading problem number  48
+NSGA2 computation time: 2.0339868059381843 seconds
+Saved: results/nsga2_classB_problem_48_seed_2026.csv
+feasible_rate = 0.6200 (310/500)
+Solved problem number  48
+Loading problem number  49
+NSGA2 computation time: 2.036452275933698 seconds
+Saved: results/nsga2_classB_problem_49_seed_2026.csv
+feasible_rate = 0.5100 (255/500)
+Solved problem number  49
+Loading problem number  50
+NSGA2 computation time: 2.0512776020914316 seconds
+Saved: results/nsga2_classB_problem_50_seed_2026.csv
+feasible_rate = 0.4920 (246/500)
+Solved problem number  50
+FINISHED run_all_B_instances_NSGA2.py
+
+START run_all_C_instances_NSGA2.py
+Loading problem number  1
+NSGA2 computation time: 2.0660014820750803 seconds
+Saved: results/nsga2_classC_problem_1_seed_2026.csv
+feasible_rate = 0.1040 (52/500)
+Solved problem number  1
+Loading problem number  2
+NSGA2 computation time: 2.0737641740124673 seconds
+Saved: results/nsga2_classC_problem_2_seed_2026.csv
+feasible_rate = 0.0680 (34/500)
+Solved problem number  2
+Loading problem number  3
+NSGA2 computation time: 2.0813262229785323 seconds
+Saved: results/nsga2_classC_problem_3_seed_2026.csv
+feasible_rate = 0.1940 (97/500)
+Solved problem number  3
+Loading problem number  4
+NSGA2 computation time: 2.332103027962148 seconds
+Saved: results/nsga2_classC_problem_4_seed_2026.csv
+feasible_rate = 0.1920 (96/500)
+Solved problem number  4
+Loading problem number  5
+NSGA2 computation time: 2.3886551710311323 seconds
+Saved: results/nsga2_classC_problem_5_seed_2026.csv
+feasible_rate = 0.0040 (2/500)
+Solved problem number  5
+Loading problem number  6
+NSGA2 computation time: 2.3693032530136406 seconds
+Saved: results/nsga2_classC_problem_6_seed_2026.csv
+feasible_rate = 0.2080 (104/500)
+Solved problem number  6
+Loading problem number  7
+NSGA2 computation time: 2.3548456681892276 seconds
+Saved: results/nsga2_classC_problem_7_seed_2026.csv
+feasible_rate = 0.1720 (86/500)
+Solved problem number  7
+Loading problem number  8
+NSGA2 computation time: 2.182883905014023 seconds
+Saved: results/nsga2_classC_problem_8_seed_2026.csv
+feasible_rate = 0.1580 (79/500)
+Solved problem number  8
+Loading problem number  9
+NSGA2 computation time: 2.1483680980745703 seconds
+Saved: results/nsga2_classC_problem_9_seed_2026.csv
+feasible_rate = 0.0680 (34/500)
+Solved problem number  9
+Loading problem number  10
+NSGA2 computation time: 2.181176522979513 seconds
+Saved: results/nsga2_classC_problem_10_seed_2026.csv
+feasible_rate = 0.1600 (80/500)
+Solved problem number  10
+Loading problem number  11
+NSGA2 computation time: 2.2137499139644206 seconds
+Saved: results/nsga2_classC_problem_11_seed_2026.csv
+feasible_rate = 0.2320 (116/500)
+Solved problem number  11
+Loading problem number  12
+NSGA2 computation time: 2.206520628882572 seconds
+Saved: results/nsga2_classC_problem_12_seed_2026.csv
+feasible_rate = 0.1720 (86/500)
+Solved problem number  12
+Loading problem number  13
+NSGA2 computation time: 2.1929277260787785 seconds
+Saved: results/nsga2_classC_problem_13_seed_2026.csv
+feasible_rate = 0.2200 (110/500)
+Solved problem number  13
+Loading problem number  14
+NSGA2 computation time: 2.1987362010404468 seconds
+Saved: results/nsga2_classC_problem_14_seed_2026.csv
+feasible_rate = 0.0040 (2/500)
+Solved problem number  14
+Loading problem number  15
+NSGA2 computation time: 2.2735360730439425 seconds
+Saved: results/nsga2_classC_problem_15_seed_2026.csv
+feasible_rate = 0.1900 (95/500)
+Solved problem number  15
+Loading problem number  16
+NSGA2 computation time: 2.2038205738645047 seconds
+Saved: results/nsga2_classC_problem_16_seed_2026.csv
+feasible_rate = 0.1360 (68/500)
+Solved problem number  16
+Loading problem number  17
+NSGA2 computation time: 2.248048017034307 seconds
+Saved: results/nsga2_classC_problem_17_seed_2026.csv
+feasible_rate = 0.1440 (72/500)
+Solved problem number  17
+Loading problem number  18
+NSGA2 computation time: 2.1419067399110645 seconds
+Saved: results/nsga2_classC_problem_18_seed_2026.csv
+feasible_rate = 0.1140 (57/500)
+Solved problem number  18
+Loading problem number  19
+NSGA2 computation time: 2.0807674289681017 seconds
+Saved: results/nsga2_classC_problem_19_seed_2026.csv
+feasible_rate = 0.1800 (90/500)
+Solved problem number  19
+Loading problem number  20
+NSGA2 computation time: 2.0706512180622667 seconds
+Saved: results/nsga2_classC_problem_20_seed_2026.csv
+feasible_rate = 0.0100 (5/500)
+Solved problem number  20
+Loading problem number  21
+NSGA2 computation time: 2.091243655886501 seconds
+Saved: results/nsga2_classC_problem_21_seed_2026.csv
+feasible_rate = 0.2080 (104/500)
+Solved problem number  21
+Loading problem number  22
+NSGA2 computation time: 2.0769985890947282 seconds
+Saved: results/nsga2_classC_problem_22_seed_2026.csv
+feasible_rate = 0.1580 (79/500)
+Solved problem number  22
+Loading problem number  23
+NSGA2 computation time: 2.0805957159027457 seconds
+Saved: results/nsga2_classC_problem_23_seed_2026.csv
+feasible_rate = 0.0420 (21/500)
+Solved problem number  23
+Loading problem number  24
+NSGA2 computation time: 2.131276117172092 seconds
+Saved: results/nsga2_classC_problem_24_seed_2026.csv
+feasible_rate = 0.2220 (111/500)
+Solved problem number  24
+Loading problem number  25
+NSGA2 computation time: 2.079470563912764 seconds
+Saved: results/nsga2_classC_problem_25_seed_2026.csv
+feasible_rate = 0.1740 (87/500)
+Solved problem number  25
+Loading problem number  26
+NSGA2 computation time: 2.085878337966278 seconds
+Saved: results/nsga2_classC_problem_26_seed_2026.csv
+feasible_rate = 0.0000 (0/500)
+Solved problem number  26
+Loading problem number  27
+NSGA2 computation time: 2.4074125490151346 seconds
+Saved: results/nsga2_classC_problem_27_seed_2026.csv
+feasible_rate = 0.1400 (70/500)
+Solved problem number  27
+Loading problem number  28
+NSGA2 computation time: 2.3501876019872725 seconds
+Saved: results/nsga2_classC_problem_28_seed_2026.csv
+feasible_rate = 0.1880 (94/500)
+Solved problem number  28
+Loading problem number  29
+NSGA2 computation time: 2.36525290296413 seconds
+Saved: results/nsga2_classC_problem_29_seed_2026.csv
+feasible_rate = 0.1640 (82/500)
+Solved problem number  29
+Loading problem number  30
+NSGA2 computation time: 2.3351349018048495 seconds
+Saved: results/nsga2_classC_problem_30_seed_2026.csv
+feasible_rate = 0.0580 (29/500)
+Solved problem number  30
+Loading problem number  31
+NSGA2 computation time: 2.183708122931421 seconds
+Saved: results/nsga2_classC_problem_31_seed_2026.csv
+feasible_rate = 0.0400 (20/500)
+Solved problem number  31
+Loading problem number  32
+NSGA2 computation time: 2.2305535359773785 seconds
+Saved: results/nsga2_classC_problem_32_seed_2026.csv
+feasible_rate = 0.1100 (55/500)
+Solved problem number  32
+Loading problem number  33
+NSGA2 computation time: 2.252591176191345 seconds
+Saved: results/nsga2_classC_problem_33_seed_2026.csv
+feasible_rate = 0.0880 (44/500)
+Solved problem number  33
+Loading problem number  34
+NSGA2 computation time: 2.219703092938289 seconds
+Saved: results/nsga2_classC_problem_34_seed_2026.csv
+feasible_rate = 0.1620 (81/500)
+Solved problem number  34
+Loading problem number  35
+NSGA2 computation time: 2.2139892280101776 seconds
+Saved: results/nsga2_classC_problem_35_seed_2026.csv
+feasible_rate = 0.1200 (60/500)
+Solved problem number  35
+Loading problem number  36
+NSGA2 computation time: 2.2332143830135465 seconds
+Saved: results/nsga2_classC_problem_36_seed_2026.csv
+feasible_rate = 0.1840 (92/500)
+Solved problem number  36
+Loading problem number  37
+NSGA2 computation time: 2.1751357847824693 seconds
+Saved: results/nsga2_classC_problem_37_seed_2026.csv
+feasible_rate = 0.0540 (27/500)
+Solved problem number  37
+Loading problem number  38
+NSGA2 computation time: 2.1985629538539797 seconds
+Saved: results/nsga2_classC_problem_38_seed_2026.csv
+feasible_rate = 0.1600 (80/500)
+Solved problem number  38
+Loading problem number  39
+NSGA2 computation time: 2.234294201945886 seconds
+Saved: results/nsga2_classC_problem_39_seed_2026.csv
+feasible_rate = 0.2540 (127/500)
+Solved problem number  39
+Loading problem number  40
+NSGA2 computation time: 2.1953571271151304 seconds
+Saved: results/nsga2_classC_problem_40_seed_2026.csv
+feasible_rate = 0.2520 (126/500)
+Solved problem number  40
+Loading problem number  41
+NSGA2 computation time: 2.099750416819006 seconds
+Saved: results/nsga2_classC_problem_41_seed_2026.csv
+feasible_rate = 0.1660 (83/500)
+Solved problem number  41
+Loading problem number  42
+NSGA2 computation time: 2.1163166291080415 seconds
+Saved: results/nsga2_classC_problem_42_seed_2026.csv
+feasible_rate = 0.1820 (91/500)
+Solved problem number  42
+Loading problem number  43
+NSGA2 computation time: 2.060975702945143 seconds
+Saved: results/nsga2_classC_problem_43_seed_2026.csv
+feasible_rate = 0.0000 (0/500)
+Solved problem number  43
+Loading problem number  44
+NSGA2 computation time: 2.076598370913416 seconds
+Saved: results/nsga2_classC_problem_44_seed_2026.csv
+feasible_rate = 0.1320 (66/500)
+Solved problem number  44
+Loading problem number  45
+NSGA2 computation time: 2.06396663794294 seconds
+Saved: results/nsga2_classC_problem_45_seed_2026.csv
+feasible_rate = 0.1580 (79/500)
+Solved problem number  45
+Loading problem number  46
+NSGA2 computation time: 2.090835527982563 seconds
+Saved: results/nsga2_classC_problem_46_seed_2026.csv
+feasible_rate = 0.1800 (90/500)
+Solved problem number  46
+Loading problem number  47
+NSGA2 computation time: 2.0775689219590276 seconds
+Saved: results/nsga2_classC_problem_47_seed_2026.csv
+feasible_rate = 0.1280 (64/500)
+Solved problem number  47
+Loading problem number  48
+NSGA2 computation time: 2.079147174023092 seconds
+Saved: results/nsga2_classC_problem_48_seed_2026.csv
+feasible_rate = 0.1400 (70/500)
+Solved problem number  48
+Loading problem number  49
+NSGA2 computation time: 2.203306492883712 seconds
+Saved: results/nsga2_classC_problem_49_seed_2026.csv
+feasible_rate = 0.0760 (38/500)
+Solved problem number  49
+Loading problem number  50
+NSGA2 computation time: 2.334363266825676 seconds
+Saved: results/nsga2_classC_problem_50_seed_2026.csv
+feasible_rate = 0.1980 (99/500)
+Solved problem number  50
+FINISHED run_all_C_instances_NSGA2.py

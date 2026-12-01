@@ -8,9 +8,11 @@ from pymoo.indicators.hv import HV
 
 
 BATCH_SIZE = 1
-REF_POINT = np.array([1.1, 1.1, 1.1], dtype=float)
+REF_POINT = np.array([1.1, 1.1], dtype=float)
+# REF_POINT = np.array([1.1, 1.1, 1.1], dtype=float)
 
-results_dir = Path("results")
+# results_dir = Path("results")
+results_dir = Path(__file__).resolve().parent.parent / "results"
 
 CSV_PATHS = {
     # "Random": results_dir / "random_search_1_2026.csv",
@@ -18,20 +20,21 @@ CSV_PATHS = {
     # "EHVI": results_dir / "qlognehvi_1_2026.csv",
     # "ParEGO": results_dir / "qlognparego_1_2026.csv",
 
-    "Random": results_dir / "random_classC_problem_1_seed_2026.csv",
-    "NSGA2": results_dir / "nsga2_classC_problem_1_seed_2026.csv",
-    "EHVI": results_dir / "qlognehvi_classC_problem_1_seed_2026.csv",
+    "Random": results_dir / "random_classC_problem_39_seed_2026.csv",
+    "NSGA2": results_dir / "nsga2_classC_problem_39_seed_2026.csv",
+    # "EHVI": results_dir / "qlognehvi_classC_problem_1_seed_2026.csv",
     
     
 }
 
+# f_min = [188.89249743   0.        ]
+# f_max = [433.4723801   0.69     ]
 
+f_min = np.array([100,  0.00], dtype=float)
+f_max = np.array([1000,  1.00], dtype=float)
 
-# f_min = np.array([-5.77324791e+01,  1.10000000e-02,  1.87497145e+03], dtype=float)
-# f_max = np.array([-1.55639257e+01,  1.00000000e+00,  3.77577478e+03], dtype=float)
-
-f_min = np.array([-64.06877899,  0,  1518.41508745], dtype=float)
-f_max = np.array([-1.63654194e+01,  3.00000000e-01,  4.13916751e+03], dtype=float)
+# f_min = np.array([-64.06877899,  0,  1518.41508745], dtype=float)
+# f_max = np.array([-1.63654194e+01,  3.00000000e-01,  4.13916751e+03], dtype=float)
 
 denom = f_max - f_min
 denom[denom == 0] = 1.0
@@ -55,7 +58,8 @@ def compute_hv_curve(csv_path):
             hvs.append(0.0)
             continue
 
-        F = cur_feas[["f1", "f2", "f3"]].to_numpy(dtype=float)
+        F = cur_feas[["f13", "f2"]].to_numpy(dtype=float)
+        # F = cur_feas[["f1", "f2", "f3"]].to_numpy(dtype=float)
 
         fronts = NonDominatedSorting().do(F)
         F_best = F[fronts[0]]
@@ -72,7 +76,7 @@ plt.figure()
 color_map = {
     "Random": "C0",
     "NSGA2": "C1",
-    "EHVI": "C2",
+    # "EHVI": "C2",
     # "ParEGO": "C3",
 }
 

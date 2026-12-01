@@ -5,7 +5,7 @@ from optimisation.NSGA2 import run_nsga2
 
 
 algorithm_seed = 2026
-problem_nr = 19
+problem_nr = 0
 
 
 # Load one fixed benchmark set
