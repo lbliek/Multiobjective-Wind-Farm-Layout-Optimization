@@ -119,7 +119,7 @@ for objective in OBJECTIVE_COLUMNS:
 
 #######################       f13 ---> -1/f13     ###########################
 
-# Transform f13 before calculating normalisation bounds and HV.
+# # Transform f13 before calculating normalisation bounds and HV.
 if (df["f13"] == 0).any():
     raise ValueError("f13 contains zero, so -1/f13 cannot be calculated.")
 
